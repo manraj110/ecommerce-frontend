@@ -1,12 +1,41 @@
-# React + Vite
+⸻
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+E-Commerce Single Page Web Application
 
-Currently, two official plugins are available:
+Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+https://ecommerce-frontend-three-eta.vercel.app
 
-## Expanding the ESLint configuration
+(After opening the site and reloading please give it a minuate to access the product cards from backend deployed on Render
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+⸻
+
+GitHub Repositories
+	•	Frontend (React + Vite + Axios): https://github.com/manraj110/ecommerce-frontend.git
+	•	Backend (Node.js + MongoDB + JWT): https://github.com/manraj110/ecommerce-backend.git
+
+⸻
+
+Features:
+
+Backend
+	•	Authentication APIs using JWT (Signup & Login)
+	•	CRUD APIs for products
+	•	Cart APIs (add / remove items)
+	•	Cart persists after logging out
+	•	Used Postman to seed & test products
+
+Frontend
+	•	Signup & Login pages
+	•	Product listing page with filters (price, categories)
+	•	Cart page with add/remove items
+	•	Responsive, professional UI built with React + Vite
+
+⸻
+
+Tech Stack
+	•	Frontend: React (Vite), Axios
+	•	Backend: Node.js, Express, MongoDB, JWT
+	•	Database: MongoDB Atlas
+	•	Deployment: Vercel (Frontend), Render (Backend)
